@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biodata Dian Sarah Wati</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Dijalankan paling awal supaya tema langsung benar (tidak berkedip).
+    // Pakai pilihan yang tersimpan; kalau belum ada, ikuti pengaturan perangkat.
+    (function () {
+      var tersimpan = null;
+      try { tersimpan = localStorage.getItem('tema'); } catch (e) {}
+      var malam = tersimpan
+        ? tersimpan === 'malam'
+        : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-tema', malam ? 'malam' : 'siang');
+    })();
+  </script>
+</head>
+<body>
+  <div class="progres" id="progres"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ===== Header: nama, tanggal & jam, tombol tema, menu ===== -->
+  <header class="header" id="header">
+    <div class="wadah header-atas">
+      <a class="merek" href="#beranda">Biodata Dian</a>
+      <div class="waktu"><span id="tanggal"></span> <span id="jam"></span></div>
+      <button class="tombol-tema" id="tombolTema" type="button" aria-label="Ganti mode terang atau gelap">
+        <span class="titik"></span><span id="labelTema">Mode gelap</span>
+      </button>
+    </div>
+    <div class="wadah">
+      <nav class="menu" id="menu" aria-label="Menu halaman">
+        <a href="#beranda">Beranda</a>
+        <a href="#data-pribadi">Data Pribadi</a>
+        <a href="#alamat-kontak">Alamat &amp; Kontak</a>
+        <a href="#keluarga">Keluarga</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#organisasi">Organisasi</a>
+        <a href="#prestasi">Prestasi</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#profil">Profil</a>
+        <a href="#hubungi">Hubungi Saya</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wadah">
+
+    <!-- ===== Beranda ===== -->
+    <section id="beranda" class="hero">
+      <img src="diri.jpeg" id="foto" class="foto" alt="Foto Dian Sarah Wati" title="Klik fotoku!">
+      <div class="hero-teks">
+        <p class="sapaan" id="sapaan"></p>
+        <h1>Dian Sarah Wati</h1>
+        <p class="peran">Mahasiswa Teknologi Rekayasa Internet (TRI)</p>
+        <p class="lokasi">Timika, Papua Tengah</p>
+        <div class="chip-baris">
+          <span class="chip" id="chipUmur"></span>
+          <span class="chip" id="chipUltah"></span>
+        </div>
+        <div class="hero-tombol">
+          <a class="tombol utama" href="#hubungi">Hubungi saya</a>
+          <a class="tombol" href="#data-pribadi">Lihat data pribadi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Data Pribadi ===== -->
+    <section id="data-pribadi" class="bagian">
+      <h2>Data pribadi</h2>
+      <p class="sub">Identitas singkat tentang saya.</p>
+      <dl class="data panel">
+        <div><dt>Nama lengkap</dt><dd>Dian Sarah Wati</dd></div>
+        <div><dt>Nama panggilan</dt><dd>Dian</dd></div>
+        <div><dt>Tempat, tanggal lahir</dt><dd>Timika, 27 Juli 2007</dd></div>
+        <div><dt>Umur</dt><dd id="umurData">19 tahun</dd></div>
+        <div><dt>Jenis kelamin</dt><dd>Perempuan</dd></div>
+        <div><dt>Agama</dt><dd>Islam</dd></div>
+        <div><dt>Kewarganegaraan</dt><dd>WNI (Warga Negara Indonesia)</dd></div>
+        <div><dt>Suku</dt><dd>Jawa (Banyuwangi)</dd></div>
+        <div><dt>Golongan darah</dt><dd>AB</dd></div>
+        <div><dt>Tinggi badan</dt><dd>160 cm</dd></div>
+        <div><dt>Berat badan</dt><dd>50 kg</dd></div>
+        <div><dt>Status pernikahan</dt><dd>Belum menikah</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== Alamat & Kontak ===== -->
+    <section id="alamat-kontak" class="bagian">
+      <h2>Alamat &amp; kontak</h2>
+      <p class="sub">Klik nomor HP atau email untuk menyalinnya.</p>
+      <dl class="data panel">
+        <div><dt>Alamat</dt><dd>Jalan Nuri SP 4 JLR 4, Timika</dd></div>
+        <div><dt>Domisili saat ini</dt><dd>Timika</dd></div>
+        <div><dt>Provinsi dan kode pos</dt><dd>Papua Tengah, 99910</dd></div>
+        <div>
+          <dt>Nomor HP</dt>
+          <dd>
+            <button class="salin" type="button" data-salin="085250952492" title="Klik untuk menyalin">085250952492</button>
+            <a class="link-kecil" href="https://wa.me/6285250952492" target="_blank" rel="noopener">Buka WhatsApp</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd>
+            <button class="salin" type="button" data-salin="dyansarah677@gmail.com" title="Klik untuk menyalin">dyansarah677@gmail.com</button>
+          </dd>
+        </div>
+        <div>
+          <dt>Media sosial</dt>
+          <dd>
+            <a href="https://www.instagram.com/xyiansrah" target="_blank" rel="noopener">Instagram</a>
+            &nbsp;|&nbsp;
+            <a href="https://github.com/dyansarah80-blip" target="_blank" rel="noopener">GitHub</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ===== Keluarga ===== -->
+    <section id="keluarga" class="bagian">
+      <h2>Keluarga</h2>
+      <p class="sub">Orang-orang yang selalu mendukung saya.</p>
+      <dl class="data panel">
+        <div><dt>Ayah</dt><dd>Saroji <span class="redup">(Peternak)</span></dd></div>
+        <div><dt>Ibu</dt><dd>Hartatik <span class="redup">(Ibu rumah tangga)</span></dd></div>
+        <div><dt>Urutan anak</dt><dd>Anak ke-2 dari 5 bersaudara</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== Pendidikan ===== -->
+    <section id="pendidikan" class="bagian">
+      <h2>Pendidikan</h2>
+      <p class="sub">Perjalanan sekolah saya dari TK sampai perguruan tinggi.</p>
+      <ol class="garis-waktu panel">
+        <li><span class="jenjang">TK</span><span class="nama-sekolah">Mitra Kencana</span></li>
+        <li><span class="jenjang">Sekolah Dasar</span><span class="nama-sekolah">SD INPRES Timika 4</span></li>
+        <li><span class="jenjang">Sekolah Menengah Pertama</span><span class="nama-sekolah">SMP Negeri 5</span></li>
+        <li><span class="jenjang">Sekolah Menengah Kejuruan</span><span class="nama-sekolah">SMK YPMNU</span></li>
+        <li class="sekarang"><span class="jenjang">Perguruan Tinggi</span><span class="nama-sekolah">Amamapare, jurusan Teknologi Rekayasa Internet (TRI)</span></li>
+      </ol>
+    </section>
+
+    <!-- ===== Organisasi ===== -->
+    <section id="organisasi" class="bagian">
+      <h2>Organisasi dan kepanitiaan</h2>
+      <p class="sub">Tempat saya belajar bekerja sama.</p>
+      <dl class="data panel">
+        <div><dt>Organisasi</dt><dd>HIMA TRI (Himpunan Mahasiswa TRI)</dd></div>
+        <div><dt>Jabatan</dt><dd>Anggota</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== Prestasi (isi sendiri) ===== -->
+    <section id="prestasi" class="bagian">
+      <h2>Prestasi</h2>
+      <p class="sub">Penghargaan, juara lomba, atau sertifikat yang pernah saya raih.</p>
+      <ul class="panel kartu-daftar">
+        <li>
+          <h3 class="entri-judul">Presentasi</h3>
+          <p>Mendapatkan sertifikat magang.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Keahlian (isi sendiri) ===== -->
+    <section id="keahlian" class="bagian">
+      <h2>Keahlian</h2>
+      <p class="sub">Kemampuan yang sedang dan sudah saya kuasai.</p>
+      <ul class="panel kartu-daftar">
+        <li>
+          <h3 class="entri-judul">Kerja sama tim</h3>
+          <p>Mampu bekerja sama, berkomunikasi, dan membantu tim menyelesaikan tugas dengan baik.</p>
+        </li>
+        <li>
+          <h3 class="entri-judul">Desain sederhana</h3>
+          <p>Mampu membuat desain sederhana menggunakan Canva, seperti poster, pengumuman, atau bahan presentasi.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Pengalaman (isi sendiri) ===== -->
+    <section id="pengalaman" class="bagian">
+      <h2>Pengalaman</h2>
+      <p class="sub">Kegiatan, magang, kunjungan, atau proyek yang pernah saya ikuti.</p>
+      <article class="panel">
+        <h3 class="entri-judul">Peserta Magang</h3>
+        <p class="entri-tempat">Badan Pendapatan Daerah (Bapenda)</p>
+        <p class="entri-waktu">Juli - Agustus 2025</p>
+        <ul class="daftar">
+          <li>Membantu pekerjaan administrasi dan pengarsipan dokumen.</li>
+          <li>Membantu memasukkan serta memeriksa data.</li>
+          <li>Menyiapkan dan merapikan berkas pelayanan.</li>
+          <li>Membantu staf dalam kegiatan operasional kantor.</li>
+          <li>Melatih ketelitian, kedisiplinan, dan kemampuan bekerja sama.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===== Profil ===== -->
+    <section id="profil" class="bagian">
+      <h2>Profil</h2>
+      <p class="sub">Sedikit cerita tentang diri saya.</p>
+      <div class="panel">
+        <blockquote class="motto">
+          “Jalani setiap proses dengan sabar, terus belajar dari setiap kesalahan, dan jangan takut mencoba hal-hal baru.
+          Tidak harus selalu cepat untuk mencapai tujuan, yang penting tetap melangkah dan tidak mudah menyerah.”
+          <footer>Motto hidup</footer>
+        </blockquote>
+
+        <dl class="data">
+          <div><dt>Cita-cita</dt><dd>Jadi orang sukses</dd></div>
+          <div><dt>Kekurangan</dt><dd>Kurang percaya diri saat berbicara di depan umum</dd></div>
+        </dl>
+
+        <h3>Kelebihan</h3>
+        <div class="chip-baris">
+          <span class="chip">Suka membantu</span>
+          <span class="chip">Bertanggung jawab</span>
+          <span class="chip">Mudah beradaptasi</span>
+        </div>
+
+        <h3>Hobi</h3>
+        <div class="chip-baris">
+          <span class="chip">Nonton film</span>
+          <span class="chip">Badminton</span>
+        </div>
+
+        <h3>Deskripsi singkat</h3>
+        <p>Seseorang yang masih terus belajar untuk menjadi lebih baik, lebih aktif, dan percaya diri,
+          serta mampu bekerja sama dengan baik dalam tim.</p>
+      </div>
+    </section>
+
+    <!-- ===== Hubungi Saya ===== -->
+    <section id="hubungi" class="bagian">
+      <h2>Hubungi saya</h2>
+      <p class="sub">Isi formulir berikut untuk mengirim pesan. Semua kolom wajib diisi.</p>
+
+      <form class="panel form" id="formKontak" novalidate>
+        <div class="isian">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama kamu">
+          <p class="galat" id="galat-nama"></p>
+        </div>
+
+        <div class="isian">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+          <p class="galat" id="galat-email"></p>
+        </div>
+
+        <div class="isian">
+          <label for="subjek">Subjek</label>
+          <input id="subjek" name="subjek" type="text" placeholder="Tentang apa pesan ini?">
+          <p class="galat" id="galat-subjek"></p>
+        </div>
+
+        <div class="isian">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="5" maxlength="500" placeholder="Tulis pesanmu di sini"></textarea>
+          <div class="baris-bawah">
+            <p class="galat" id="galat-pesan"></p>
+            <span class="hitung" id="hitung">0/500</span>
+          </div>
+        </div>
+
+        <div class="form-tombol">
+          <button class="tombol utama" type="submit">Kirim lewat email</button>
+          <button class="tombol" type="button" id="kirimWA">Kirim lewat WhatsApp</button>
+        </div>
+        <p class="status" id="statusForm" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <p>© 2026 Dian Sarah Wati. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+  </footer>
+
+  <button class="ke-atas" id="keAtas" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
